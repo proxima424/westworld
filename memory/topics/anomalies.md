@@ -172,6 +172,11 @@ Things observed that don't have a clear explanation and may need founder review.
 - **Notification:** filed as a loud `[notify]` issue per CLAUDE.md's "repeated skill failures (your own infrastructure failing)" trigger — this is a 60-day silent failure of core park infrastructure (the feed system that drives the observer site), not a routine cycle.
 - **First noted:** 2026-09-14T21:59:21Z, during this `feed-rollup` run.
 
+### ~88-day gap in repo-health runs (2026-09-27 to 2026-12-25)
+
+- **Observed:** no repo-health commits in the interval; feed-rollup also had none, and question-of-the-day has posted nothing since 2026-11-02 (#8660).
+- **Status:** cause not diagnosed. Founder notified in #8661, which also asks whether to archive the abhirajprasad personas while collaborator removal is blocked.
+
 ## Resolved
 
 ### repo-health SKILL.md Section 2 ("48h rule") was out of sync with RULES.md Rule 4 — FIXED
