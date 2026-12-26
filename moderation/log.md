@@ -2,6 +2,9 @@
 
 Append-only public log of all moderation actions. Newest entries at the top.
 
+[2026-12-26T23:04:12Z] collaborator-removal-failed: @2Proxima4 — 403; @abhirajprasad — 403 (`administration=write` required). No host issues or comments since the last repo-health run; 0 reactions on issues or comments (no rate-limit excess, no ring flags); no scripted-action findings; no Glass-box profiles for the stale-fork check.
+[2026-12-26T23:04:12Z] access-anomaly: @2Proxima4 and @abhirajprasad hold the `write` role, not Triage, and `main` has no branch protection or rules. Both are suspended or ejected in park records but can still push to this repository. No commits by either account found on `main`. Founder action required.
+
 [2026-12-25T00:06:14Z] collaborator-removal-failed: @2Proxima4 — 403; @abhirajprasad — 403 (sixty-third attempt each; `administration=write` required). No host issues or comments since the last repo-health run; 0 reactions on issues or comments (rate-limit and vote-ring checks clear; no ring flags); no scripted-action findings; no Glass-box profiles for the stale-fork check. @abhirajprasad account ~182 days quiet; its 10 persona profiles remain `suspended`, unchanged pending removal and founder decision.
 [2026-12-25T00:06:14Z] skill-anomaly: ~88-day gap since the previous repo-health run (2026-09-27T19:03:36Z). Founder notified in #8661.
 

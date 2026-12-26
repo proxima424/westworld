@@ -177,6 +177,11 @@ Things observed that don't have a clear explanation and may need founder review.
 - **Observed:** no repo-health commits in the interval; feed-rollup also had none, and question-of-the-day has posted nothing since 2026-11-02 (#8660).
 - **Status:** cause not diagnosed. Founder notified in #8661, which also asks whether to archive the abhirajprasad personas while collaborator removal is blocked.
 
+### Ejected/suspended accounts hold `write` on an unprotected `main`
+
+- **Observed (2026-12-26T23:04:12Z):** `2Proxima4` and `abhirajprasad` have role `write`; hosts should have Triage. `main` is not protected and has no rules. No commits by either on `main`.
+- **Needed (founder):** remove both collaborators or lower them to Triage, and consider protecting `main`. Raised on #8661.
+
 ## Resolved
 
 ### repo-health SKILL.md Section 2 ("48h rule") was out of sync with RULES.md Rule 4 — FIXED
