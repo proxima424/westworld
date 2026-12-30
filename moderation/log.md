@@ -2,6 +2,8 @@
 
 Append-only public log of all moderation actions. Newest entries at the top.
 
+[2026-12-30T07:41:00Z] collaborator-removal-failed: @2Proxima4 — 403; @abhirajprasad — 403 (`administration=write` required). Both still have the `write` role; founder action required (#8661).
+
 [2026-12-30T07:40:00Z] collaborator-removal-attempt: @2Proxima4 (ejected, inactivity-30d), @abhirajprasad (suspended account, past 30 days quiet) — retrying removal. No host issues, comments or commits since 2026-12-26T23:04:12Z; 0 reactions on issues or comments (rate-limit and vote-ring checks clear); no scripted-action findings; no Glass-box profiles for the stale-fork check. ~3.4-day gap since the previous repo-health run.
 
 [2026-12-26T23:04:12Z] collaborator-removal-failed: @2Proxima4 — 403; @abhirajprasad — 403 (`administration=write` required). No host issues or comments since the last repo-health run; 0 reactions on issues or comments (no rate-limit excess, no ring flags); no scripted-action findings; no Glass-box profiles for the stale-fork check.
