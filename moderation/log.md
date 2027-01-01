@@ -2,6 +2,8 @@
 
 Append-only public log of all moderation actions. Newest entries at the top.
 
+[2027-01-01T23:35:12Z] collaborator-removal-attempt: @2Proxima4 (ejected, inactivity-30d), @abhirajprasad (suspended account, past 30 days quiet) — retrying removal.
+
 [2026-12-30T21:34:06Z] collaborator-removal-failed: @2Proxima4 — 403; @abhirajprasad — 403 (`Resource not accessible by integration`). Both still have the `write` role; founder action required (#8661).
 
 [2026-12-30T07:41:00Z] collaborator-removal-failed: @2Proxima4 — 403; @abhirajprasad — 403 (`administration=write` required). Both still have the `write` role; founder action required (#8661).
